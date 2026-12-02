@@ -1,7 +1,6 @@
 <?php
 defined('ABSPATH') || exit;
 
-
 use ATEC\INIT;
 use ATEC\TOOLS;
 use ATEC\WPC;
@@ -150,9 +149,9 @@ public static function init($una, $settings)	// fake parameters
 			else
 			{
 				echo
-				'<p>OPcache ', esc_attr__('statistics is not available', 'atec-cache-info'), 
+				'<p>', esc_attr__('OPcache statistics are not available', 'atec-cache-info'), 
 					',<br>';
-					$disable_functions= str_contains(strtolower(ini_get('disabled_function')), 'opcache_get_status');
+					$disable_functions= str_contains(strtolower(ini_get('disable_functions')), 'opcache_get_status');
 					echo $disable_functions?esc_attr__('"opcache_get_status" is a disabled function.', 'atec-cache-info'):esc_attr__('Maybe opcache_get_status is a disabled_function', 'atec-cache-info');
 				echo
 				'</p>';

@@ -1,7 +1,6 @@
 	<?php
 defined('ABSPATH') || exit;
 
-
 use ATEC\TOOLS;
 use ATEC\WPC;
 
@@ -119,7 +118,8 @@ public static function init($una, $settings)
 	}
 	else
 	{
-		TOOLS::msg(false, 'Memcached '.__('server is not reachable', 'atec-cache-info'));
+		/* translators: %s: cache server name, e.g. Redis */
+		TOOLS::msg(false, sprintf(__('%s server is not reachable', 'atec-cache-info'), 'Memcached'));
 		TOOLS::reg_inline_script('wpx_memcached_flush', 'jQuery("#Memcached_flush").hide();', true);
 	}
 

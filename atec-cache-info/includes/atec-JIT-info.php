@@ -1,7 +1,6 @@
 <?php
 defined('ABSPATH') || exit;
 
-
 use ATEC\MEMORY;
 use ATEC\TOOLS;
 use ATEC\WPC;
@@ -37,7 +36,7 @@ public static function init($una, $settings)	// fake parameters
 	if ($percent) WPC::usage($percent);
 		
 	if (extension_loaded('xdebug') && strtolower(ini_get('xdebug.mode')) !== 'off') 
-		TOOLS::msg(false, 'Xdebug '.__('is enabled, so JIT will not work', 'atec-cache-info'));
+		TOOLS::msg(false, __('Xdebug is enabled, so JIT will not work', 'atec-cache-info'));
 
 }
 

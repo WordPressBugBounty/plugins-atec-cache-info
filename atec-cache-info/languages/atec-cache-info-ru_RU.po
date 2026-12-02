@@ -1,0 +1,437 @@
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atec-cache-info\n"
+"POT-Creation-Date: 2026-12-01T07:38:01+00:00\n"
+"Project-Id-Version: atec Cache Info\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Plugin Name of the plugin
+#: atec-cache-info.php
+msgid "atec Cache Info"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: atec-cache-info.php
+msgid "https://atecplugins.com/"
+msgstr ""
+
+#. Description of the plugin
+#: atec-cache-info.php
+msgid "Show all system caches, status and statistics (OPcache, WP-Object-Cache, JIT, APCu, Memcached, Redis, SQLite-Object-Cache)."
+msgstr "Показать все системные кэши, статус и статистику (OPcache, WP-Object-Cache, JIT, APCu, Memcached, Redis, SQLite-Object-Cache)."
+
+#. Author of the plugin
+#: atec-cache-info.php
+msgid "Chris Ahrweiler ℅ atecplugins.com"
+msgstr ""
+
+#. Author URI of the plugin
+#: atec-cache-info.php
+msgid "https://atec-systems.com/"
+msgstr ""
+
+#: includes/atec-APCu-help.php:9 includes/atec-APCu-help.php:10
+#: includes/atec-JIT-help.php:9 includes/atec-OPC-help.php:8
+msgid "Recommended settings"
+msgstr "Рекомендуемые настройки"
+
+#: includes/atec-APCu-info.php:14 includes/atec-Memcached-info.php:14
+#: includes/atec-WPC-info.php:26
+msgid "is writeable"
+msgstr "можно записывать"
+
+#: includes/atec-APCu-info.php:14
+msgid "Writing to cache failed"
+msgstr "Не удалось записать в кэш"
+
+#: includes/atec-APCu-info.php:39 includes/atec-OPC-info.php:201
+msgid "Version"
+msgstr "Версия"
+
+#: includes/atec-APCu-info.php:40
+msgid "Type"
+msgstr "Тип"
+
+#: includes/atec-APCu-info.php:44 includes/atec-JIT-info.php:32
+#: includes/atec-Memcached-info.php:61 includes/atec-Memcached-info.php:65
+#: includes/atec-OPC-info.php:110 includes/atec-server-info.php:248
+msgid "Memory"
+msgstr "Память"
+
+#: includes/atec-APCu-info.php:45 includes/atec-JIT-info.php:33
+#: includes/atec-Memcached-info.php:62 includes/atec-OPC-info.php:129
+#: includes/atec-OPC-info.php:171
+msgid "Used"
+msgstr "Использовано"
+
+#: includes/atec-APCu-info.php:46 includes/atec-Memcached-info.php:63
+#: includes/atec-WPC-info.php:57
+msgid "Items"
+msgstr "Объекты"
+
+#: includes/atec-APCu-info.php:48 includes/atec-Memcached-info.php:64
+#: includes/atec-OPC-groups-pro.php:58 includes/atec-OPC-info.php:138
+#: includes/atec-SQLite-info.php:20 includes/atec-WPC-info.php:38
+#: includes/atec-WPC-info.php:58
+msgid "Hits"
+msgstr "Попадания"
+
+#: includes/atec-APCu-info.php:49 includes/atec-Memcached-info.php:66
+#: includes/atec-OPC-info.php:139 includes/atec-SQLite-info.php:21
+#: includes/atec-WPC-info.php:39 includes/atec-WPC-info.php:59
+msgid "Misses"
+msgstr "Промахи"
+
+#: includes/atec-APCu-info.php:56
+msgid "APCu usage is beyond 90%. Please consider increasing ‘apc.shm_size’ option"
+msgstr "Использование APCu превышает 90 %. Рекомендуется увеличить параметр ‘apc.shm_size’"
+
+#: includes/atec-APCu-info.php:57
+msgid "Shared memory info is not available"
+msgstr "Информация о разделяемой памяти недоступна"
+
+#: includes/atec-APCu-info.php:60
+msgid "Not in use"
+msgstr "Не используется"
+
+#: includes/atec-APCu-info.php:68
+msgid "cache data could NOT be retrieved"
+msgstr "Данные кэша НЕ могут быть извлечены"
+
+#: includes/atec-extensions-info-pro.php:28 includes/atec-wpci-dashboard.php:12
+#: includes/atec-wpci-dashboard.php:28 includes/atec-wpci-instructions.php:98
+msgid "Extensions"
+msgstr "Расширения"
+
+#: includes/atec-extensions-info-pro.php:33
+msgid "Installed extensions"
+msgstr "Установленные расширения"
+
+#: includes/atec-extensions-info-pro.php:34
+#: includes/atec-extensions-info-pro.php:52
+msgid "extensions are marked green"
+msgstr "расширения отмечены зеленым"
+
+#: includes/atec-extensions-info-pro.php:51
+msgid "Recommended extensions"
+msgstr "Рекомендуемые расширения"
+
+#: includes/atec-extensions-info-pro.php:52
+msgid "Installed"
+msgstr "Установлено"
+
+#: includes/atec-extensions-info-pro.php:56
+msgid "Core"
+msgstr "Ядро"
+
+#: includes/atec-extensions-info-pro.php:57
+msgid "Cache"
+msgstr "Кэш"
+
+#: includes/atec-extensions-info-pro.php:58
+msgid "Optional"
+msgstr "Необязательный"
+
+#: includes/atec-JIT-info.php:29
+msgid "config"
+msgstr "конфигурация"
+
+#: includes/atec-JIT-info.php:39
+msgid "Xdebug is enabled, so JIT will not work"
+msgstr "Xdebug включён, поэтому JIT не будет работать"
+
+#: includes/atec-Memcached-info.php:52 includes/atec-Memcached-info.php:90
+msgid "Connection"
+msgstr "Соединение"
+
+#: includes/atec-Memcached-info.php:53 includes/atec-Memcached-info.php:99
+msgid "Host"
+msgstr "Хост"
+
+#: includes/atec-Memcached-info.php:54 includes/atec-Memcached-info.php:102
+msgid "Port"
+msgstr "Порт"
+
+#: includes/atec-Memcached-info.php:55
+msgid "Serializers"
+msgstr "Сериализаторы"
+
+#: includes/atec-Memcached-info.php:109
+msgid "Save"
+msgstr "Сохранить"
+
+#. translators: %s: cache server name, e.g. Redis
+#: includes/atec-Memcached-info.php:122 includes/atec-Redis-info.php:130
+msgid "%s server is not reachable"
+msgstr "Сервер %s недоступен"
+
+#: includes/atec-OPC-groups-pro.php:36 includes/atec-wpci-dashboard.php:12
+#: includes/atec-wpci-instructions.php:75
+msgid "Scripts"
+msgstr "Скрипты"
+
+#: includes/atec-OPC-groups-pro.php:50
+msgid "Scan root folder for PHP scripts"
+msgstr "Сканировать корневую папку на наличие PHP-скриптов"
+
+#: includes/atec-OPC-groups-pro.php:58
+msgid "Key"
+msgstr "Ключ"
+
+#: includes/atec-OPC-groups-pro.php:58
+msgid "Size"
+msgstr "Размер"
+
+#: includes/atec-OPC-groups-pro.php:58
+msgid "Last used"
+msgstr "Последний раз использовался"
+
+#: includes/atec-OPC-groups-pro.php:58
+msgid "Revalidate"
+msgstr "Ревалидация"
+
+#: includes/atec-OPC-info.php:130
+msgid "Free"
+msgstr "Свободно"
+
+#: includes/atec-OPC-info.php:134
+msgid "Wasted"
+msgstr "Потеряно"
+
+#: includes/atec-OPC-info.php:152
+msgid "OPcache statistics are not available"
+msgstr "Статистика OPcache недоступна"
+
+#: includes/atec-OPC-info.php:155
+msgid "\"opcache_get_status\" is a disabled function."
+msgstr "«opcache_get_status» — отключённая функция."
+
+#: includes/atec-OPC-info.php:155
+msgid "Maybe opcache_get_status is a disabled_function"
+msgstr "Возможно, opcache_get_status — отключённая функция"
+
+#: includes/atec-OPC-info.php:162
+msgid "Strings"
+msgstr "Строки"
+
+#: includes/atec-OPC-info.php:181 includes/atec-WPC-info.php:81
+msgid "explained"
+msgstr "объяснение"
+
+#: includes/atec-OPC-info.php:182
+msgid "OPcache improves PHP performance by storing precompiled script bytecode in shared memory, thereby removing the need for PHP to load and parse scripts on each request"
+msgstr "OPcache повышает производительность PHP, сохраняя предварительно скомпилированный байт-код скрипта в разделяемой памяти, тем самым устраняя необходимость в загрузке и парсинге скриптов PHP при каждом запросе"
+
+#: includes/atec-OPC-info.php:195
+msgid "Details"
+msgstr "Подробности"
+
+#: includes/atec-OPC-info.php:202
+msgid "Revalidate freq."
+msgstr "Частота ревалидации"
+
+#: includes/atec-OPC-info.php:203
+msgid "Validate TS."
+msgstr "Проверка врем. меток"
+
+#: includes/atec-OPC-info.php:204
+msgid "Override"
+msgstr "Переопределение"
+
+#: includes/atec-OPC-info.php:205
+msgid "Comments"
+msgstr "Комментарии"
+
+#: includes/atec-OPC-info.php:206
+msgid "Max waste"
+msgstr "Макс. потери"
+
+#: includes/atec-OPC-info.php:207
+msgid "Consistency"
+msgstr "Согласованность"
+
+#: includes/atec-OPC-info.php:213
+msgid "Max acc. files"
+msgstr "Макс. количество файлов"
+
+#: includes/atec-OPC-info.php:227
+msgid "Max real"
+msgstr "Макс. реальных"
+
+#: includes/atec-OPC-info.php:229
+msgid "Scripts cached"
+msgstr "Скрипты кэшированы"
+
+#: includes/atec-OPC-info.php:230
+msgid "Keys cached"
+msgstr "Ключи кэшированы"
+
+#: includes/atec-server-info.php:129
+msgid "Server Info"
+msgstr "Информация о сервере"
+
+#: includes/atec-server-info.php:184
+msgid "Operating system"
+msgstr "Операционная система"
+
+#: includes/atec-server-info.php:184
+msgid "Architecture"
+msgstr "Архитектура"
+
+#: includes/atec-server-info.php:184
+msgid "Date/Time"
+msgstr "Дата/Время"
+
+#: includes/atec-server-info.php:184
+msgid "total"
+msgstr "всего"
+
+#: includes/atec-server-info.php:184
+msgid "free"
+msgstr "свободно"
+
+#: includes/atec-server-info.php:208
+msgid "Location"
+msgstr "Расположение"
+
+#: includes/atec-server-info.php:212
+msgid "Server"
+msgstr "Сервер"
+
+#: includes/atec-server-info.php:244
+msgid "limit"
+msgstr "предел"
+
+#: includes/atec-server-info.php:245
+msgid "mem."
+msgstr "пам."
+
+#: includes/atec-server-info.php:246
+msgid "usage"
+msgstr "использование"
+
+#: includes/atec-server-info.php:259
+msgid "PHP Settings"
+msgstr "Настройки PHP"
+
+#: includes/atec-server-info.php:274
+msgid "root"
+msgstr "корень"
+
+#: includes/atec-server-info.php:274 includes/atec-server-info.php:306
+msgid "size"
+msgstr "размер"
+
+#: includes/atec-server-info.php:279
+msgid "Versions"
+msgstr "Версии"
+
+#: includes/atec-server-info.php:294
+msgid "Database"
+msgstr "База данных"
+
+#: includes/atec-server-info.php:295
+msgid "driver"
+msgstr "драйвер"
+
+#: includes/atec-server-info.php:295
+msgid "user"
+msgstr "пользователь"
+
+#: includes/atec-server-info.php:305
+msgid "Database settings"
+msgstr "Настройки базы данных"
+
+#: includes/atec-server-info.php:306
+msgid "conn."
+msgstr "соед."
+
+#: includes/atec-server-info.php:306
+msgid "packet"
+msgstr "пакет"
+
+#: includes/atec-WPC-info.php:26 includes/atec-WPC-info.php:81
+msgid "object cache"
+msgstr "кэш объектов"
+
+#: includes/atec-WPC-info.php:26
+msgid "Writing to WP object cache failed"
+msgstr "Не удалось записать в кэш объектов WP"
+
+#: includes/atec-WPC-info.php:41
+msgid "Sets"
+msgstr "Записи"
+
+#. translators: %s: LiteSpeed Cache version
+#: includes/atec-WPC-info.php:70
+msgid "LiteSpeed cache v.%s is active."
+msgstr "LiteSpeed Cache v.%s активен."
+
+#: includes/atec-WPC-info.php:76
+msgid "The WP object cache is persistent"
+msgstr "Кэш объектов WP является постоянным"
+
+#: includes/atec-WPC-info.php:82
+msgid "The WP object cache boosts performance by storing keys that might be used by multiple scripts while handling a page request."
+msgstr "Кэш объектов WP повышает производительность за счет хранения ключей, которые могут использоваться несколькими скриптами при обработке запроса страницы."
+
+#: includes/atec-WPC-info.php:83
+msgid "Nonetheless, this cache is solely valid for the current request, unless a persistent object cache, such as APCu, is installed"
+msgstr "Тем не менее, этот кэш действителен только для текущего запроса, если не установлен постоянный объектный кэш, такой как APCu"
+
+#: includes/atec-wpci-cpanel.php:43 includes/atec-wpci-cpanel.php:87
+#: includes/ATEC/WPC.php:73
+msgid "Object Cache"
+msgstr "Кэш объектов"
+
+#: includes/atec-wpci-cpanel.php:87
+msgid "Persistent"
+msgstr "Постоянный"
+
+#: includes/ATEC/WPC.php:81
+msgid "Page Cache"
+msgstr "Кэш страницы"
+
+#: includes/ATEC/WPC.php:100
+msgid "Hitrate"
+msgstr "Процент попаданий"
+
+#: includes/ATEC/WPC.php:119
+msgid "Usage"
+msgstr "Использование"
+
+#: includes/ATEC/WPC.php:131 includes/ATEC/WPC.php:236
+msgid "Flushing"
+msgstr "Очистка"
+
+#: includes/ATEC/WPC.php:157
+msgid "Empty cache"
+msgstr "Очистить кэш"
+
+#: includes/ATEC/WPC.php:160
+msgid "Site"
+msgstr "Сайт"
+
+#: includes/ATEC/WPC.php:160
+msgid "All"
+msgstr "Все"
+
+#: includes/ATEC/WPC.php:182
+msgid "is NOT enabled"
+msgstr "НЕ включено"
+
+#: includes/ATEC/WPC.php:183
+msgid "extension is NOT installed/enabled"
+msgstr "расширение НЕ установлено/не включено"
+
+#: includes/ATEC/WPC.php:236
+msgid "succeeded"
+msgstr "успешно"
+
+#: includes/ATEC/WPC.php:236
+msgid "failed"
+msgstr "не удалось"

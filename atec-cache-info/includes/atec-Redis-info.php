@@ -2,7 +2,6 @@
 // 1: redis-cli: | 2: auth pwd | 3: CONFIG SET requirepass pwd
 defined('ABSPATH') || exit;
 
-
 use ATEC\TOOLS;
 use ATEC\WPC;
 
@@ -127,7 +126,8 @@ public static function init($una, $settings)
 	}
 	else 
 	{
-		TOOLS::msg(false, 'Redis '.__('server is not reachable', 'atec-cache-info'));
+		/* translators: %s: cache server name, e.g. Redis */
+		TOOLS::msg(false, sprintf(__('%s server is not reachable', 'atec-cache-info'), 'Redis'));
 		TOOLS::reg_inline_script('wpx_redis_flush', 'jQuery("#Redis_flush").hide();', true);
 	}
 

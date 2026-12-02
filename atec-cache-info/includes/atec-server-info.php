@@ -265,8 +265,6 @@ public static function init($una = null, $license_ok = true)
 				
 				self::tblFooter();
 
-			//TOOLS::div(-1);
-		
 		if ($unlimited)
 		{
 			TOOLS::div(0);
@@ -305,7 +303,7 @@ public static function init($una = null, $license_ok = true)
 				self::tblFooter();
 
 				self::tblHeader($db_info['name'], __('Database settings', 'atec-cache-info'),
-					['DB max. '.__('conn.', 'atec-cache-info'), 'DB max. '.__('packages', 'atec-cache-info'), 'DB '.__('size', 'atec-cache-info'), 'DB Index '.__('size', 'atec-cache-info')]);
+					['DB max. '.__('conn.', 'atec-cache-info'), 'DB max. '.__('packet', 'atec-cache-info'), 'DB '.__('size', 'atec-cache-info'), 'DB Index '.__('size', 'atec-cache-info')]);
 					
 					echo 
 					'<td>', ($db_max_conn?esc_attr($db_max_conn[0]->Value):esc_attr($empty)), '</td>';
@@ -316,7 +314,6 @@ public static function init($una = null, $license_ok = true)
 				
 				self::tblFooter();
 
-			TOOLS::div(-1);
 		}
 
 	TOOLS::div(-3);

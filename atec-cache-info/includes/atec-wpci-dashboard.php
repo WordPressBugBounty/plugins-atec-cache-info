@@ -40,6 +40,5 @@ use ATEC\TOOLS;
 		}
 
 	TOOLS::page_footer();
-	TOOLS::loader_dots(0);   // remove this line once TOOLS is rolled out 260624
 
 })();

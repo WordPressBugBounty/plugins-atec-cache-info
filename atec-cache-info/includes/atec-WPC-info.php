@@ -1,7 +1,6 @@
 <?php
 defined('ABSPATH') || exit;
 
-
 use ATEC\TOOLS;
 use ATEC\WPC;
 
@@ -24,7 +23,7 @@ private static function test_wp_writable()
 	$testKey= 'atec_wp_test_key';
 	wp_cache_set($testKey, 'hello');
 	$success=wp_cache_get($testKey)=== 'hello';
-	TOOLS::badge($success, 'WP '.__('object cache', 'atec-cache-info').' '.__('is writeable', 'atec-cache-info'), 'Writing to WP '.__('object cache', 'atec-cache-info').' failed');
+	TOOLS::badge($success, 'WP '.__('object cache', 'atec-cache-info').' '.__('is writeable', 'atec-cache-info'), __('Writing to WP object cache failed', 'atec-cache-info'));
 	if ($success) wp_cache_delete($testKey);
 }
 
@@ -67,13 +66,14 @@ public static function init()
 			echo 
 			'<p>'; 
 				\ATEC\SVG::echo('litespeed'); 
-				echo ' LiteSpeed ', esc_attr__('cache', 'atec-cache-info'), ' v.', esc_html(LSCWP_V), ' ', esc_attr__('is active', 'atec-cache-info'), 
-			'.</p>';
+				/* translators: %s: LiteSpeed Cache version */
+				echo ' ', sprintf(esc_html__('LiteSpeed cache v.%s is active.', 'atec-cache-info'), esc_html(LSCWP_V)), 
+			'</p>';
 		}
 	}
 
 	global $_wp_using_ext_object_cache;
-	if ($_wp_using_ext_object_cache) TOOLS::msg(true, 'WP '.__('object cache', 'atec-cache-info').' '.__('is persistent', 'atec-cache-info'));
+	if ($_wp_using_ext_object_cache) TOOLS::msg(true, __('The WP object cache is persistent', 'atec-cache-info'));
 
 	self::test_wp_writable();
 

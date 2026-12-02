@@ -1,7 +1,6 @@
 <?php
 defined('ABSPATH') || exit;
 
-
 use ATEC\TOOLS;
 use ATEC\WPC;
 
@@ -12,7 +11,7 @@ private static function test_apcu_writable()
 	$testKey= 'atec_apcu_test_key';
 	apcu_add($testKey, 'hello');
 	$success= apcu_fetch($testKey)=== 'hello';
-	TOOLS::badge($success, 'APCu '.__('is writeable', 'atec-cache-info'), 'Writing to cache failed');
+	TOOLS::badge($success, 'APCu '.__('is writeable', 'atec-cache-info'), __('Writing to cache failed', 'atec-cache-info'));
 	if ($success) apcu_delete($testKey);
 }
 

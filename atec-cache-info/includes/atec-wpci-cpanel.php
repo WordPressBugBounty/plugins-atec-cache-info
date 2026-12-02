@@ -74,28 +74,32 @@ return function($una, $license_ok = true)
 
 		TOOLS::div('g-25');
 	
-				foreach(['OP', 'WP', 'JIT'] as $type)
-				{ 
-					WPC::cache_block(__DIR__, $una, $cache_settings, $type, $enabled);
-					TOOLS::div($type==='JIT'?-1:0);
-				}
+			foreach(['OP', 'WP', 'JIT'] as $type)
+			{ 
+				WPC::cache_block(__DIR__, $una, $cache_settings, $type, $enabled);
+				TOOLS::div($type==='JIT'?-1:0);
+			}
 		
-		TOOLS::div(-2);
+		TOOLS::div(-1);
 
+	TOOLS::div(-1);
+				
 	TOOLS::little_block(__('Persistent', 'atec-cache-info').' '.__('Object Cache', 'atec-cache-info'));
 
 	TOOLS::div('border-g');		
-
+			
 		TOOLS::div('g-25');
-		
+					
 			foreach(['APCu', 'Redis', 'Memcached', 'SQLite'] as $type)
 			{ 
 				WPC::cache_block(__DIR__, $una, $cache_settings, $type, $enabled); 
 				TOOLS::div($type==='SQLite'?-1:0);
 			}
-	
-	TOOLS::div(-2);
-	
+		
+		TOOLS::div(-1);
+
+	TOOLS::div(-1);
+			
 	if ($opc_file_only) TOOLS::reg_inline_script('wpci_file_only','jQuery("#OP_flush, #JIT_flush").hide();');
 	
 };
